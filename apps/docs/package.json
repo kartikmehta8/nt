@@ -13,7 +13,7 @@
   },
   "dependencies": {
     "fumadocs-core": "^15.3.0",
-    "fumadocs-mdx": "^13.0.8",
+    "fumadocs-mdx": "^16.1.4",
     "fumadocs-ui": "^15.3.0",
     "next": "^15.5.27",
     "react": "^19.3.0",
